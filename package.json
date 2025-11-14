@@ -1,0 +1,39 @@
+{
+  "name": "precision-protocol",
+  "version": "0.1.0",
+  "description": "Capital-backed finality oracle for prediction markets on BNB Chain",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "coverage": "hardhat coverage",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network bscTestnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network bscMainnet",
+    "clean": "hardhat clean",
+    "flatten": "hardhat flatten",
+    "size": "hardhat size-contracts"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "solidity",
+    "smart-contracts",
+    "prediction-markets",
+    "oracle",
+    "finality",
+    "bnb-chain",
+    "defi"
+  ],
+  "author": "Precision Protocol",
+  "license": "BSL-1.1",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^4.9.6",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,34 @@
+# Security file for Precision Protocol
+
+# Environment variables (CRITICAL!)
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+
+# Hardhat files
+cache/
+artifacts/
+
+# Test coverage
+coverage/
+coverage.json
+
+# Deployment outputs
+deployment.json
+addresses.json
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+.env
+
+# Windows temp files (MS Office locks these)
+~$*.docx
+~$*.pptx
